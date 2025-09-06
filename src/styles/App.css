@@ -1,0 +1,392 @@
+body{
+    margin: 0;
+    padding:0;
+    font-family: sans-serif;
+    background-color: lightgray;
+    color: rgba(0,0,0,0.7);
+}
+.header{
+    background-color:rgba(0,0,180,0.5);
+    color: whitesmoke;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(34, 34, 169, 0.3);
+    width: 100%;
+}
+.header-left{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    color:#FFEB3B;
+    margin-left: 40px;
+    font-weight:bold;
+    font-size: 35px;
+}
+.header-right{
+    margin-right: 30px;
+    display: flex;  
+      
+}
+.link{
+   position: relative;
+  text-decoration: none;
+  color: white;
+  padding: 5px;
+  margin-inline: 10px;
+    
+}
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px; 
+  width: 0;
+  height: 3px;
+  background-color: white;
+  transition: width 0.5s ; 
+}
+.link:hover::after{
+    width: 100%;
+}
+.header-menu{
+    display: none;
+    cursor: pointer;
+    position:relative;
+    right: 10px;
+    font-size: 30px;
+    font-weight: bold;
+}
+@media (max-width:768px){
+    .header-menu{
+        display: block;
+        color: white;
+    }
+    .header-right{
+        position: absolute;
+        top: 80px;
+        right: -15px;
+        flex-direction: column;
+        width: 180px;
+        display: none;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: white;
+    }
+    .header-right.open{
+          display: flex;                  
+    }
+    .link{
+        margin:  10px 0;
+        color: rgb(0,0,0);
+        margin: 2px;
+        position: relative;
+        z-index: 10;
+        }
+    .link:hover{
+        background-color: lightgrey;
+    }
+    .header-left{
+        font-size: 30px;
+    }
+}
+
+/* --------------HOME---------- */
+.images{
+    margin-top: 10px;
+    position:relative;
+    opacity: 0.8;
+}
+.left-arrow,.right-arrow{
+    color: white;
+    font-size: 30px;
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    cursor: pointer;
+    position:absolute;
+    bottom: 50%;
+}
+.left-arrow{  
+    left: 0;
+}
+.right-arrow{
+    right: 0;
+}
+.images img{
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+     object-fit: cover;
+}
+.about{
+    margin:50px auto ;
+    width:80%;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 0 10px 2px gray;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-inline:auto;
+    padding: 10px;
+    padding-top: 20px;
+}
+.about:hover{
+   transform : scale(0.9);
+   transition: transform 0.3s ease-in-out;
+}
+.title{
+    color: rgba(18, 18, 203, 0.5);
+    margin: 20px;
+    text-align: left;
+}
+.description{
+    text-align: left;
+    line-height: 30px;
+    margin: 20px ;
+   
+}
+.description span{
+    color: rgba(23, 23, 197, 0.5);
+    font-weight: bold;
+}
+.Acknowledgements{
+    text-align: left;
+    width: 80%;
+   }
+@media (max-width: 600px) {
+    .title {
+        font-size: 20px;
+        text-align: center;
+    }
+    span{
+        font-size:20px ;
+    }
+    .description {
+        font-size: 14px;
+        line-height: 22px;
+        margin: 15px 0;
+        text-align: justify;
+    }
+    .about {
+        padding: 15px;
+    }
+    .footer {
+        font-size: 14px;
+        padding: 10px;
+    }
+    .left-arrow, .right-arrow {
+        font-size: 20px;
+        width: 25px;
+        height: 25px;
+    }
+    .form{
+        width: 100%;
+        gap:0;
+        margin-block: 10px;
+        border: none;
+        
+    }
+    .form div{
+        flex-direction: column;
+        gap:0;
+    }
+    label{
+        width: 100%;
+        margin: 0 0 0px 0;
+    }
+    .form div input ,.form div label{
+        width: 80%;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .about {
+        width: 50%;
+        font-size: 17px;
+    }
+    .description {
+        font-size: 15px;
+        line-height: 25px;
+    }
+     .footer {
+        font-size: 14px;
+        padding: 10px;
+    }
+   
+}
+
+/* ------------Footer----- */
+.footer{
+    background-color: #fff;
+    background-color:rgba(0,0,180,0.5);
+    margin-top: 30px;
+    text-align: center;
+    color:lightgrey;
+    font-size: 18px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.footer p{
+    margin: 0;
+    padding: 5px;
+    font-size: 16px;
+}
+
+/* ----------Water-Isuues--------- */
+
+.complaints-description{
+   margin: 50px auto;
+   width: 80%;
+   text-align: left;
+   line-height: 30px;
+   font-size: 20px;
+}
+.second{
+    margin-top:-20px;
+}
+.form-title{
+    color: rgba(23, 23, 197, 0.5);
+    text-align: center;
+    font-size: 25px;    
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    margin-inline: auto;
+    border-radius: 10px;
+    margin-block: 50px;
+    font-size: 20px;
+}
+.form div{
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+    width: 100%;
+    align-items: center;
+}
+label{
+    width: 30%;
+    color: rgba(18, 18, 203, 0.5);
+    margin: 20px;
+    font-weight: bold;
+}
+input,textarea{
+    border: none;
+    border-radius: 3px;
+    font-size: 16px;
+    width: 80%;
+    background-color: rgba(140, 140, 205, 0.5);
+    color: rgba(23, 23, 197, 0.5);
+    resize: none;
+    padding: 10px;
+}
+textarea{
+    height: 80px;
+}
+button{
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(23, 23, 197, 0.5);
+    color: white;
+    width: 100px;
+    font-size: 15px;
+    box-shadow: 2px 2px 5px rgba(23, 23, 197, 0.5);
+    border-radius: 5px;
+    font-weight: bold;
+    margin-block: 20px;
+}
+button:hover{
+    background-color:rgba(76, 76, 198, 0.9);
+    transform: scale(0.9);
+    transition: all 0.3s ease;
+}
+
+/* ----------Hospitals--------- */
+.hospitals-info{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    margin-inline:auto ;
+    margin-block: 20px;
+    justify-content: center;
+    
+}
+.hospital{
+    width: 35%;
+    padding: 10px;
+    margin: 10px;
+    background-color: rgba(173, 173, 220, 0.5);
+    box-shadow: 0 0 5px 2px rgba(140, 140, 205, 0.5);
+    border-radius: 5px;
+    text-align: center;
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+.hospital:hover{
+    transform: scale(0.9);
+}
+a{
+    text-decoration: none;
+    color: grey;
+}
+.hospital div{
+    display: flex;
+    gap: 10px;
+    margin-block:15px;
+    justify-content: center;
+    flex-wrap: wrap; 
+
+}
+
+.hstl-title{
+    text-align: center;
+    margin: 50px;
+
+}
+.hospital-name,.hstl-title{
+    color: rgba(18, 18, 203, 0.5) ;
+    font-weight: bold;
+}
+
+@media (max-width: 1024px) {
+    .hospital {
+        width: 45%; 
+    }
+}
+
+@media (max-width: 768px) {
+    .hospital {
+        width: 80%; 
+    }
+    .hstl-title {
+        margin: 20px;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hospital {
+        width: 80%;
+        padding: 12px;
+        margin: 8px 0;
+        font-size: 16px;
+    }
+    .hospital div{
+        font-size: 16px;
+    }
+    .hospital-name {
+        font-size: 1rem;
+    }
+}
+
